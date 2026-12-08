@@ -1,1 +1,276 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5fc">
+  <meta name="description" content="Astra-WM — a window manager built with Rust.">
+  <title>Astra-WM — Your desktop, your flow.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+  <a class="brand" href="#">
+    <span class="brand-icon">✳</span>
+    Astra<span class="accent">-WM</span>
+  </a>
+
+  <nav class="nav-links" id="navLinks">
+    <a href="#features">Features</a>
+    <a href="#preview">Preview</a>
+    <a href="#install">Installation</a>
+    <a href="#docs">Documentation</a>
+  </nav>
+
+  <div class="nav-actions">
+    <button class="icon-button" id="themeToggle" aria-label="Toggle theme">☾</button>
+    <a class="button primary small" href="https://github.com/Astra-WM" target="_blank">GitHub ↗</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">
+      <span class="status-dot"></span>
+      BUILT WITH RUST
+    </div>
+
+    <h1>
+      Your desktop.<br>
+      <span class="gradient-text">Your flow.</span>
+    </h1>
+
+    <p class="hero-description">
+      Meet Astra-WM. A Rust-powered window manager
+      designed to make your desktop feel like yours.
+    </p>
+
+    <div class="hero-actions">
+      <a href="#install" class="button primary">
+        Get started <span>→</span>
+      </a>
+      <a href="https://github.com/Astra-WM"
+         target="_blank" class="button tonal">
+        <span>⌘</span> Explore source
+      </a>
+    </div>
+
+    <div class="hero-meta">
+      <span>⚙ Rust</span>
+      <span>·</span>
+      <span>Open source</span>
+      <span>·</span>
+      <span>Linux</span>
+    </div>
+  </div>
+
+  <div class="desktop-preview" id="preview">
+    <div class="desktop-topbar">
+      <span>✳ ASTRA</span>
+      <span>Workspace 01</span>
+      <span>12:48 PM</span>
+    </div>
+
+    <div class="desktop-windows">
+      <div class="window terminal-window">
+        <div class="window-header">
+          <span class="window-dots">● ● ●</span>
+          <span>Terminal</span>
+        </div>
+        <div class="terminal-content">
+          <p><span class="purple">user@astra</span>:~$ neofetch</p>
+          <p class="terminal-output">
+            OS: Linux<br>
+            WM: Astra-WM<br>
+            Language: Rust<br>
+            Shell: zsh
+          </p>
+          <p><span class="purple">user@astra</span>:~$ <span class="cursor">▌</span></p>
+        </div>
+      </div>
+
+      <div class="window editor-window">
+        <div class="window-header">
+          <span class="window-dots">● ● ●</span>
+          <span>main.rs</span>
+        </div>
+        <div class="editor-content">
+          <span class="code-purple">fn</span> main() {<br>
+          &nbsp;&nbsp;<span class="code-purple">println!</span>(<br>
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-green">"Hello, Astra!"</span><br>
+          &nbsp;&nbsp;);<br>
+          }
+        </div>
+      </div>
+    </div>
+
+    <div class="desktop-dock">
+      <span>⌘</span><span>▣</span><span>⌨</span><span>◈</span><span>⚙</span>
+    </div>
+
+    <div class="preview-caption">
+      <span class="status-dot"></span>
+      A glimpse into your workspace
+    </div>
+  </div>
+</section>
+
+<section class="features section" id="features">
+  <div class="section-heading">
+    <div class="eyebrow">01 / FEATURES</div>
+    <h2>Made for the way<br>you work.</h2>
+    <p>Designed around a clean, focused desktop experience.</p>
+  </div>
+
+  <div class="feature-grid">
+    <article class="feature-card">
+      <div class="feature-icon">⌘</div>
+      <h3>Keyboard first</h3>
+      <p>Keep your hands on the keyboard and your workflow uninterrupted.</p>
+    </article>
+
+    <article class="feature-card">
+      <div class="feature-icon">▦</div>
+      <h3>Window management</h3>
+      <p>Organise your workspace and keep your windows under control.</p>
+    </article>
+
+    <article class="feature-card">
+      <div class="feature-icon">⚡</div>
+      <h3>Rust powered</h3>
+      <p>Built in Rust with an emphasis on performance and reliability.</p>
+    </article>
+
+    <article class="feature-card">
+      <div class="feature-icon">◈</div>
+      <h3>Customisable</h3>
+      <p>Make your environment work the way you want it to.</p>
+    </article>
+
+    <article class="feature-card">
+      <div class="feature-icon">▧</div>
+      <h3>Workspaces</h3>
+      <p>Keep projects, tasks and applications organised.</p>
+    </article>
+
+    <article class="feature-card">
+      <div class="feature-icon">⌁</div>
+      <h3>Open source</h3>
+      <p>Explore the source, contribute and help shape Astra-WM.</p>
+    </article>
+  </div>
+</section>
+
+<section class="install-section section" id="install">
+  <div class="section-heading">
+    <div class="eyebrow">02 / GET STARTED</div>
+    <h2>Ready to explore Astra?</h2>
+    <p>Get the source code and build the project.</p>
+  </div>
+
+  <div class="install-card">
+    <div class="install-card-header">
+      <span>Terminal</span>
+      <span class="language-label">BASH</span>
+    </div>
+
+    <div class="command">
+      <span>$</span>
+      <code>git clone https://github.com/Astra-WM/REPOSITORY.git</code>
+      <button class="copy-button" data-copy="git clone https://github.com/Astra-WM/REPOSITORY.git">Copy</button>
+    </div>
+
+    <div class="command">
+      <span>$</span>
+      <code>cd REPOSITORY</code>
+      <button class="copy-button" data-copy="cd REPOSITORY">Copy</button>
+    </div>
+
+    <div class="command">
+      <span>$</span>
+      <code>cargo build --release</code>
+      <button class="copy-button" data-copy="cargo build --release">Copy</button>
+    </div>
+
+    <p class="install-note">
+      Replace REPOSITORY with the actual repository name and
+      check its README for dependencies and launch instructions.
+    </p>
+  </div>
+</section>
+
+<section class="shortcuts-section section">
+  <div class="section-heading">
+    <div class="eyebrow">03 / WORKFLOW</div>
+    <h2>Your keyboard.<br>Your shortcuts.</h2>
+    <p>Showcase your window manager's keybindings here.</p>
+  </div>
+
+  <div class="shortcut-card">
+    <div class="shortcut-row">
+      <span>Focus next window</span>
+      <kbd>Super</kbd><kbd>J</kbd>
+    </div>
+    <div class="shortcut-row">
+      <span>Focus previous window</span>
+      <kbd>Super</kbd><kbd>K</kbd>
+    </div>
+    <div class="shortcut-row">
+      <span>Close active window</span>
+      <kbd>Super</kbd><kbd>Q</kbd>
+    </div>
+    <div class="shortcut-row">
+      <span>Open terminal</span>
+      <kbd>Super</kbd><kbd>Enter</kbd>
+    </div>
+    <div class="shortcut-row">
+      <span>Switch workspace</span>
+      <kbd>Super</kbd><kbd>1–9</kbd>
+    </div>
+    <p class="install-note">Example bindings — replace with Astra-WM's actual defaults.</p>
+  </div>
+</section>
+
+<section class="cta-section section" id="docs">
+  <div class="cta-card">
+    <div class="eyebrow">OPEN SOURCE · RUST</div>
+    <h2>Build something<br><span class="gradient-text">better.</span></h2>
+    <p>Explore Astra-WM, check out the source and become part of the project.</p>
+
+    <div class="hero-actions centered">
+      <a class="button primary"
+         href="https://github.com/Astra-WM"
+         target="_blank">
+        Explore GitHub ↗
+      </a>
+      <a class="button tonal"
+         href="https://github.com/Astra-WM">
+        Documentation
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <a class="brand" href="#">
+    <span class="brand-icon">✳</span>
+    Astra<span class="accent">-WM</span>
+  </a>
+  <span>Made with Rust and a little creativity.</span>
+  <a href="https://github.com/Astra-WM">GitHub ↗</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
